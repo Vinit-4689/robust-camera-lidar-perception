@@ -1,0 +1,1 @@
+# Pin exact versions once the baseline runs (pip freeze after Phase 1 works)
